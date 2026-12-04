@@ -16,16 +16,7 @@
 
 ---
 
-<p align="center">
-  <a href="https://github.com/Wall-of-Shames">
-    <img src="https://raw.githubusercontent.com/Wall-of-Shames/.github/refs/heads/main/profile/wall-of-shames.jpg" alt="Wall of Shames" width="99%">
-  </a>
-</p>
 
-
-
-
----
 
 
 
