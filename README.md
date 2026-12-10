@@ -1,15 +1,7 @@
 
 
 
-## NEW CODEY THEMES - HTOP + [KAWAII](https://github.com/VolkanSah/Codey/tree/main/.codey_themes/kawaii_korean) 😙
 
-<p align="center">
-  <a href="https://github.com/VolkanSah/Codey">
-    <img src="https://raw.githubusercontent.com/VolkanSah/Codey/refs/heads/main/codey.svg" alt="Codey - live status of my GitHub pet" width="99%">
-  </a>
-</p>
-
----
 
 > [!IMPORTANT]
 > My private GitHub account where I invent, transform, create, and destroy! "No Support" for Orgas here! Use the Orgas' request channels, please!
@@ -284,6 +276,16 @@ soon
 - Your lies won't work here 😆
 
 </details>
+
+---
+
+## NEW CODEY THEMES - HTOP + [KAWAII](https://github.com/VolkanSah/Codey/tree/main/.codey_themes/kawaii_korean) 😙
+
+<p align="center">
+  <a href="https://github.com/VolkanSah/Codey">
+    <img src="https://raw.githubusercontent.com/VolkanSah/Codey/refs/heads/main/codey.svg" alt="Codey - live status of my GitHub pet" width="99%">
+  </a>
+</p>
 
 ---
 
