@@ -148,7 +148,7 @@ Look, Morty, we live in a universe of infinite possibilities. Infinite. So why t
 
 | Repo | Version | Release | Date |
 |---|---|---|---|
-| Codey | 2.2.3-space | [2.2.3 (Space Theme added)](https://github.com/VolkanSah/Codey/releases/tag/2.2.3-space) | 2026-11-12 |
+| Codey | 2.2.4 | [2.2.4](https://github.com/VolkanSah/Codey/releases/tag/2.2.4) | 2026-12-09 |
 
 <!-- LAST_RELEASED-END -->
 
@@ -163,7 +163,7 @@ Look, Morty, we live in a universe of infinite possibilities. Infinite. So why t
 
 | Date | Repo | Commit | Author | Status |
 |---|---|---|---|---|
-| 2026-12-08 | Codey | [🐾 Codey updated 🐾](https://github.com/VolkanSah/Codey/commit/4c9395728acb7a0625421d3655f248cc6d0a9b65) | actions-user | ✔️ |
+| 2026-12-10 | Codey | [Update README.md](https://github.com/VolkanSah/Codey/commit/31f56603281b83e54467b977020b453d8bc7d1e0) | VolkanSah | ✔️ |
 
 <!-- LAST_FIX-END -->
 
