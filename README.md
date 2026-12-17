@@ -245,9 +245,48 @@ Look, Morty, we live in a universe of infinite possibilities. Infinite. So why t
 
 
 <details>
-<summary>Friends</summary>
+<summary>Plugins</summary>
 
-soon
+
+---
+
+<details><summary>Wordpress</summary>
+
+### Plugins
+
+| Plugin | Description | Stars |
+| :--- | :--- | :--- |
+| **[Debug-Logger-Pro](https://github.com/VolkanSah/Debug-Logger-Pro)** | Debug logging for WordPress | ![Stars](https://img.shields.io/github/stars/VolkanSah/Debug-Logger-Pro?style=flat-square&logo=github) |
+| **[WP-Admin-Post-View-All](https://github.com/VolkanSah/WP-Admin-Post-View-All)** | View all posts directly in the WP Admin | ![Stars](https://img.shields.io/github/stars/VolkanSah/WP-Admin-Post-View-All?style=flat-square&logo=github) |
+| **[Warning-function-for-WordPress](https://github.com/VolkanSah/Warning-function-for-WordPress)** | Warning functions for WordPress | ![Stars](https://img.shields.io/github/stars/VolkanSah/Warning-function-for-WordPress?style=flat-square&logo=github) |
+| **[Custom-Fields-Eraser](https://github.com/VolkanSah/Custom-Fields-Eraser)** | Easily delete and clean up custom fields | ![Stars](https://img.shields.io/github/stars/VolkanSah/Custom-Fields-Eraser?style=flat-square&logo=github) |
+| **[Media-Upload-only-for-Admins-in-WordPress](https://github.com/VolkanSah/Media-Upload-only-for-Admins-in-WordPress)** | Restrict media uploads to Admins only | ![Stars](https://img.shields.io/github/stars/VolkanSah/Media-Upload-only-for-Admins-in-WordPress?style=flat-square&logo=github) |
+| **[WP-Facebook-Engagement-Metrics](https://github.com/VolkanSah/WP-Facebook-Engagement-Metrics)** | Facebook engagement metrics for WP | ![Stars](https://img.shields.io/github/stars/VolkanSah/WP-Facebook-Engagement-Metrics?style=flat-square&logo=github) |
+| **[External-DB-Dummy-Plugin-for-WordPress](https://github.com/VolkanSah/External-DB-Dummy-Plugin-for-WordPress)** | Dummy plugin for external databases | ![Stars](https://img.shields.io/github/stars/VolkanSah/External-DB-Dummy-Plugin-for-WordPress?style=flat-square&logo=github) |
+| **[AntiAugenKrebs](https://github.com/VolkanSah/AntiAugenKrebs)** | Image viewer plugin powered by viewer.js | ![Stars](https://img.shields.io/github/stars/VolkanSah/AntiAugenKrebs?style=flat-square&logo=github) |
+| **[Super-Sexy-Custom-Buttons](https://github.com/VolkanSah/Super-Sexy-Custom-Buttons)** | Custom styled buttons | ![Stars](https://img.shields.io/github/stars/VolkanSah/Super-Sexy-Custom-Buttons?style=flat-square&logo=github) |
+| **[Dynamic-CPT-Builder](https://github.com/SDCPT/Dynamic-CPT-Builder)** | Dynamic Custom Post Type builder *(via SDCPT)* | ![Stars](https://img.shields.io/github/stars/SDCPT/Dynamic-CPT-Builder?style=flat-square&logo=github) |
+| **[WP-AI-ASSI](https://github.com/VolkanSah/WP-AI-ASSI)** | AI assistant for WordPress | ![Stars](https://img.shields.io/github/stars/VolkanSah/WP-AI-ASSI?style=flat-square&logo=github) |
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+</details>
+
+
+
+
+
 
 </details>
 
